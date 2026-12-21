@@ -1,5 +1,5 @@
 {% set name = "trame-rca" %}
-{% set version = "2.12.0" %}
+{% set version = "2.12.2" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: dfc1971532bd2276e4c7e06d74fa70292deadf1861079c244eecd203b714db41
+  sha256: 53bd7faaf3953032ab8042ea041afed61a2c9b5c28100a42362694eeb0a101b1
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
 
